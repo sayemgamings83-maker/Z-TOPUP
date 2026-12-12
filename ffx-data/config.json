@@ -1,0 +1,22 @@
+{
+  "logo": null,
+  "ffBanner": null,
+  "banners": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": ""
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "WhatsApp Helpline",
+      "url": "https://wa.me/8801870689839"
+    }
+  ],
+  "images": null,
+  "prod": null,
+  "texts": null
+}
