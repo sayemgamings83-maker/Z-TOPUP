@@ -14,7 +14,7 @@ var telegram_channel_link = "t.me/sayem986";
 var telegram_group_link = "t.me/sayem986";
 
 // =======================================================
-// YOUTUBE CHANNEL LINK
+// WHATSAPP CHANNEL LINK
 // =======================================================
 var whatsapp_channel_link = "https://wa.me/8801870689839";
 
