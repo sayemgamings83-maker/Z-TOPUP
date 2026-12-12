@@ -28,7 +28,82 @@
     "in": "img-in-1797091268344.png",
     "pop": "img-pop-1797091493005.png"
   },
-  "prod": null,
+  "prod": {
+    "uid": {
+      "packages": [
+        {
+          "label": "WEEKLY",
+          "name": "WEEKLY",
+          "price": 145
+        },
+        {
+          "label": "MONTHLY",
+          "name": "MONTHLY",
+          "price": 750
+        },
+        {
+          "label": "25 Diamond",
+          "name": "25 Diamond",
+          "price": 20
+        },
+        {
+          "label": "50 Diamond",
+          "name": "50 Diamond",
+          "price": 30
+        },
+        {
+          "label": "115 Diamond",
+          "name": "115 Diamond",
+          "price": 75
+        },
+        {
+          "label": "240 Diamond",
+          "name": "240 Diamond",
+          "price": 150
+        },
+        {
+          "label": "355 Diamond",
+          "name": "355 Diamond",
+          "price": 230
+        },
+        {
+          "label": "480 Diamond",
+          "name": "480 Diamond",
+          "price": 310
+        },
+        {
+          "label": "610 Diamond",
+          "name": "610 Diamond",
+          "price": 390
+        },
+        {
+          "label": "850 Diamond",
+          "name": "850 Diamond",
+          "price": 550
+        },
+        {
+          "label": "1240 Diamond",
+          "name": "1240 Diamond",
+          "price": 800
+        },
+        {
+          "label": "2530 Diamond",
+          "name": "2530 Diamond",
+          "price": 1610
+        },
+        {
+          "label": "5060 Diamond",
+          "name": "5060 Diamond",
+          "price": 3220
+        },
+        {
+          "label": "10120 Diamond",
+          "name": "10120 Diamond",
+          "price": 6440
+        }
+      ]
+    }
+  },
   "texts": {
     "pop": "╔════════════════════╗\n💎 𝐙 𝐓𝐎𝐏𝐔𝐏 💎\n╚════════════════════╝\n\n🔥 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 𝐙 𝐓𝐎𝐏𝐔𝐏 🔥\n\n🎮 𝐅𝐑𝐄𝐄 𝐅𝐈𝐑𝐄 𝐃𝐈𝐀𝐌𝐎𝐍𝐃 𝐓𝐎𝐏-𝐔𝐏\n\n💎 সাশ্রয়ী মূল্যে ডায়মন্ড কিনুন\n⚡ দ্রুত ডেলিভারি\n✅ সহজ ও নির্ভরযোগ্য অর্ডার\n🔥 আকর্ষণীয় অফার ও সেরা সার্ভিস\n\n━━━━━━━━━━━━━━━━\n👑 𝐎𝐖𝐍𝐄𝐑 & 𝐀𝐃𝐌𝐈𝐍\n❤️ 𝐒𝐀𝐘𝐄𝐌\n\n📞 𝐂𝐎𝐍𝐓𝐀𝐂𝐓 𝐍𝐔𝐌𝐁𝐄𝐑\n💎 𝟎𝟏𝟖𝟕𝟎𝟔𝟖𝟗𝟖𝟑𝟗"
   }
