@@ -16,7 +16,9 @@
       "url": "https://wa.me/8801870689839"
     }
   ],
-  "images": null,
+  "images": {
+    "uid": "img-uid-1797091149071.png"
+  },
   "prod": null,
   "texts": null
 }
