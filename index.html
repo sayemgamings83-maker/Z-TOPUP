@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Z Topup - Payment Wallets</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 20px; background: #f3f5fa;
+      font-family: Arial, sans-serif; color: #172033;
+    }
+    .wallet-box {
+      width: 100%; max-width: 390px; background: #fff;
+      padding: 24px; border-radius: 18px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.09);
+    }
+    h2 { margin: 0 0 8px; text-align: center; }
+    .hint { text-align: center; color: #687386; font-size: 14px; margin-bottom: 22px; }
+    .wallet {
+      width: 100%; padding: 14px; margin: 8px 0; border: 1px solid #e1e5ee;
+      border-radius: 10px; background: #fff; font-size: 16px; font-weight: 700;
+      cursor: pointer;
+    }
+    .wallet:hover { border-color: #d62828; background: #fff8f8; }
+    #details {
+      display: none; margin-top: 18px; padding: 16px;
+      border-radius: 12px; background: #f7f8fb;
+    }
+    #number { font-size: 20px; font-weight: 700; letter-spacing: .5px; }
+    .copy {
+      margin-top: 12px; padding: 10px 14px; border: 0; border-radius: 8px;
+      background: #172033; color: white; cursor: pointer;
+    }
+    .note { margin-top: 18px; font-size: 12px; color: #737d8e; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main class="wallet-box">
+    <h2>Z Topup</h2>
+    <p class="hint">পেমেন্ট করার জন্য একটি ওয়ালেট নির্বাচন করুন</p>
+
+    <button class="wallet" onclick="showWallet('বিকাশ', '01XXXXXXXXX')">বিকাশ (bKash)</button>
+    <button class="wallet" onclick="showWallet('নগদ', '01XXXXXXXXX')">নগদ (Nagad)</button>
+    <button class="wallet" onclick="showWallet('রকেট', '01XXXXXXXXX')">রকেট (Rocket)</button>
+
+    <section id="details" aria-live="polite">
+      <div id="method"></div>
+      <p id="number"></p>
+      <button class="copy" onclick="copyNumber()">নম্বর কপি করুন</button>
+    </section>
+
+    <p class="note">
+      গুরুত্বপূর্ণ: কোডে থাকা 01XXXXXXXXX-এর জায়গায় নিজের সঠিক পেমেন্ট নম্বর বসান।
+      এই পেজ শুধু নম্বর দেখায়; পেমেন্ট গ্রহণ বা যাচাই করে না।
+      গ্রাহককে টাকা পাঠানোর আগে নম্বরটি ভালোভাবে যাচাই করতে বলুন।
+    </p>
+  </main>
+
+  <script>
+    let selectedNumber = '';
+
+    function showWallet(name, number) {
+      selectedNumber = number;
+      document.getElementById('method').textContent = name + ' নম্বর:';
+      document.getElementById('number').textContent = number;
+      document.getElementById('details').style.display = 'block';
+    }
+
+    async function copyNumber() {
+      if (!selectedNumber) return;
+      try {
+        await navigator.clipboard.writeText(selectedNumber);
+        alert('নম্বর কপি হয়েছে');
+      } catch (e) {
+        alert('নম্বরটি হাতে কপি করুন: ' + selectedNumber);
+      }
+    }
+  </script>
+</body>
+</html>
