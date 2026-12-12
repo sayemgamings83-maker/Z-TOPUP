@@ -80,3 +80,46 @@
   </script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Z TOPUP Login</title>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<style>
+body {
+  background:#111827;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+  padding:70px 15px;
+}
+h1 {color:red;}
+</style>
+</head>
+<body>
+
+<h1>Z TOPUP</h1>
+<h3>Login with Google</h3>
+
+<div id="g_id_onload"
+data-client_id="YOUR_CLIENT_ID"
+data-callback="handleLogin">
+</div>
+
+<div class="g_id_signin"
+data-type="standard"
+data-size="large"
+data-theme="outline">
+</div>
+
+<script>
+function handleLogin(response) {
+  alert("Google Login successful! Token received.");
+  console.log(response.credential);
+}
+</script>
+
+</body>
+</html>
