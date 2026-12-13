@@ -198,6 +198,10 @@
           "price": 450
         }
       ]
+    },
+    "uc": {
+      "name": "OFF",
+      "title": "OFF"
     }
   },
   "texts": {
