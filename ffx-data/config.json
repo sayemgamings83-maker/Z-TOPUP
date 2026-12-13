@@ -31,6 +31,9 @@
   },
   "prod": {
     "ff": {
+      "name": "Misty box 🎁",
+      "title": "Misti box 🎁",
+      "pill": "25 diamond weekly light weekly monthly",
       "packages": [
         {
           "label": "মিষ্টি বক্স",
